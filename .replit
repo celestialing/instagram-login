@@ -1,0 +1,9 @@
+[run]
+entrypoint = "python app.py"
+
+[packager]
+language = "python3"
+ignoredPaths = [".git", "__pycache__"]
+
+[env]
+FLASK_ENV = "production"

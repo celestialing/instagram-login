@@ -1,0 +1,8 @@
+.replit
+__pycache__/
+*.pyc
+*.pyo
+credentials.json
+.env
+.DS_Store
+venv/
